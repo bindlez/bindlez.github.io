@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T18:04:18.534417+00:00",
+  "generated_at": "2026-12-11T03:09:38.772917+00:00",
   "projects": [
     {
       "id": "codefield",
@@ -334,15 +334,6 @@
           "repo": "bindlez/bdo-vision"
         },
         {
-          "id": "df03607c9c42",
-          "label": "df03607c9c42",
-          "sha": "df03607c9c42ddbf4aaa31fbde4b55773112d052",
-          "url": "versionbox/snapshots/bdo-market/df03607c9c42/index.html",
-          "date": "2026-11-02T22:42:20-05:00",
-          "message": "Add stock-aware Imperial recommendations, CP daily totals and lazy profit analysis",
-          "repo": "bindlez/bdo-vision"
-        },
-        {
           "id": "f535c955ef5a",
           "label": "f535c955ef5a",
           "sha": "f535c955ef5a1053598f6aab4122e162619a19c5",
@@ -352,12 +343,12 @@
           "repo": "bindlez/bdo-vision"
         },
         {
-          "id": "54a8b9ff0538",
-          "label": "54a8b9ff0538",
-          "sha": "54a8b9ff053847c7dd9d674c387650078dea12e7",
-          "url": "versionbox/snapshots/bdo-market/54a8b9ff0538/index.html",
-          "date": "2026-11-02T22:42:19-05:00",
-          "message": "Add lightweight Imperial buy and craft quick picks",
+          "id": "df03607c9c42",
+          "label": "df03607c9c42",
+          "sha": "df03607c9c42ddbf4aaa31fbde4b55773112d052",
+          "url": "versionbox/snapshots/bdo-market/df03607c9c42/index.html",
+          "date": "2026-11-02T22:42:20-05:00",
+          "message": "Add stock-aware Imperial recommendations, CP daily totals and lazy profit analysis",
           "repo": "bindlez/bdo-vision"
         },
         {
@@ -367,6 +358,15 @@
           "url": "versionbox/snapshots/bdo-market/221c453f6f4b/index.html",
           "date": "2026-11-02T22:42:19-05:00",
           "message": "Simplify Imperial delivery to mastery and side-by-side profit rankings",
+          "repo": "bindlez/bdo-vision"
+        },
+        {
+          "id": "54a8b9ff0538",
+          "label": "54a8b9ff0538",
+          "sha": "54a8b9ff053847c7dd9d674c387650078dea12e7",
+          "url": "versionbox/snapshots/bdo-market/54a8b9ff0538/index.html",
+          "date": "2026-11-02T22:42:19-05:00",
+          "message": "Add lightweight Imperial buy and craft quick picks",
           "repo": "bindlez/bdo-vision"
         },
         {
@@ -518,16 +518,16 @@
   ],
   "tracked": {
     "bdo-market": {
-      "head": "5fcc6ffba3cf274e527e85a82740d30743692961"
+      "head": "4c4ebdaf35f7ce00d5ed9bd8694b698a904bcd54"
     },
     "bdo-vision": {
-      "head": "5fcc6ffba3cf274e527e85a82740d30743692961"
+      "head": "4c4ebdaf35f7ce00d5ed9bd8694b698a904bcd54"
     },
     "fairycodex": {
-      "head": "bd6cf42ae39d373e563d66dafa1efb45b3923e81"
+      "head": "814eb946642916b90d3139255088b6b04730c59b"
     },
     "codefield": {
-      "head": "d94b41961bcb43da32f9be92e291990a668a2e94"
+      "head": "b568be6c983e21a920fbcd2c87715edb52e390b1"
     }
   }
 }
