@@ -9,7 +9,6 @@ build step, no dependencies, no server.
 
 | File | What it shows |
 |---|---|
-| `knuth-eye.html` | knuth-eye: the interactive CPU profile atlas, with the live demo |
 | `bdo-vision-demo.html` | BDO Vision: the companion overlay, first look |
 | `bdo-vision-cp-demo.html` | CP Intelligence: EXP curves, deployments, break-even |
 | `bdo-vision-crafting-demo.html` | Crafting planner with a dated market snapshot |
