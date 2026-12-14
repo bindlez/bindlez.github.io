@@ -20,8 +20,10 @@ build step, no dependencies, no server.
 
 The pages use sample data. They do not connect to the game and do not read your
 screen. The real tools and their source live in
-[BDO Vision](https://github.com/bindlez/bdo-vision) and
+[BDO Vision](https://github.com/Bindles/bdo-vision) and
 [FairyCodex](https://github.com/bindlez/fairycodex).
+
+The [BDO Vision 2.0 Rust specification](https://github.com/Bindles/bdo-vision/blob/main/docs/V2-SPEC.md) is the build contract for the native rewrite.
 
 ## Add a demo
 
