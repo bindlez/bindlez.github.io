@@ -14,7 +14,7 @@ build step, no dependencies, no server.
 | `bdo-vision-crafting-demo.html` | Crafting planner with a dated market snapshot |
 | `bdo-vision-crafting-rc33.html` | Crafting planner, release candidate 33 |
 | `bdo-vision-live-market-rc34.html` | Live market view, release candidate 34 |
-| `bdo-vision-project-paper.html` | The BDO Vision project paper |
+| `bdo-vision-project-paper.html` | The BDO Vision project paper, including the December 2026 “Why the Command Center stays light” performance story |
 | `fairycodex_v18_graph_studio.html` | An early FairyCodex build with the graph studio |
 | `codefield/` | The Codefield preview build |
 
